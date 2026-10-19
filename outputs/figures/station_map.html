@@ -59,7 +59,7 @@ for (const s of STATIONS) {
 }
 map.fitBounds(L.latLngBounds(STATIONS.map(s => [s.latitude, s.longitude])).pad(0.05));
 
-const legend = L.control({ position: 'topright' });
+const legend = L.control({ position: 'bottomleft' });  // top right would hide popups
 legend.onAdd = () => {
   const div = L.DomUtil.create('div', 'panel');
   const total = STATIONS.length, core = STATIONS.filter(s => s.core_ncr).length;

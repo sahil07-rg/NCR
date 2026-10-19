@@ -1,0 +1,111 @@
+station,site_id,agency,state,city,district,core_ncr,latitude,longitude,dist_delhi_km,reports_pm25_now,last_update
+"Alipur, Delhi - DPCC",site_5024,DPCC,Delhi,Delhi,Delhi,True,28.815329,77.15301,21.4,True,19-10-2026 23:00:00
+"Anand Vihar, Delhi - DPCC",site_301,DPCC,Delhi,Delhi,Delhi,True,28.647622,77.315809,9.8,True,19-10-2026 23:00:00
+"Ashok Vihar, Delhi - DPCC",site_1420,DPCC,Delhi,Delhi,Delhi,True,28.695381,77.181665,7.9,True,19-10-2026 23:00:00
+"Aya Nagar, Delhi - IITM",site_108,IITM,Delhi,Delhi,Delhi,True,28.4706914,77.1099364,20.7,True,19-10-2026 23:00:00
+"Badarpur,Delhi-DPCC",site_100409,DPCC,Delhi,Delhi,Delhi,True,28.513305,77.32634,17.0,True,19-10-2026 23:00:00
+"Bawana, Delhi - DPCC",site_1560,DPCC,Delhi,Delhi,Delhi,True,28.7762,77.051074,22.8,True,19-10-2026 23:00:00
+"Burari Crossing, Delhi - IITM",site_104,IITM,Delhi,Delhi,Delhi,True,28.7256504,77.2011573,10.6,True,19-10-2026 23:00:00
+"Burari,Delhi-DPCC",site_100408,DPCC,Delhi,Delhi,Delhi,True,28.769667,77.206805,15.4,True,19-10-2026 23:00:00
+"CRRI Mathura Road, Delhi - IITM",site_103,IITM,Delhi,Delhi,Delhi,True,28.5512005,77.2735737,10.5,True,19-10-2026 23:00:00
+"Cantonment Area, Delhi - DPCC",site_6078,DPCC,Delhi,Delhi,Delhi,True,28.594169,77.1251,9.9,True,19-10-2026 23:00:00
+"Chandni Chowk, Delhi - IITM",site_5393,IITM,Delhi,Delhi,Delhi,True,28.656756,77.227234,3.0,True,19-10-2026 23:00:00
+"Chhawla,Delhi-DPCC",site_100410,DPCC,Delhi,Delhi,Delhi,True,28.553573,76.993845,23.4,True,19-10-2026 23:00:00
+"Commonwealth Sports Complex, Delhi - DPCC",site_6079,DPCC,Delhi,Delhi,Delhi,True,28.615828,77.271992,5.7,True,19-10-2026 23:00:00
+"DTU, Delhi - CPCB",site_118,CPCB,Delhi,Delhi,Delhi,True,28.7500499,77.1112615,16.7,True,19-10-2026 23:00:00
+"Dr. Karni Singh Shooting Range, Delhi - DPCC",site_1421,DPCC,Delhi,Delhi,Delhi,True,28.498571,77.26484,15.5,True,19-10-2026 23:00:00
+"Dwarka-Sector 8, Delhi - DPCC ",site_1422,DPCC,Delhi,Delhi,Delhi,True,28.5710274,77.0719006,15.7,True,19-10-2026 23:00:00
+"Ghoga ,Delhi-DPCC",site_100418,DPCC,Delhi,Delhi,Delhi,True,28.818435,77.057932,25.9,True,19-10-2026 23:00:00
+"Ghummanhera ,Delhi-DPCC",site_100413,DPCC,Delhi,Delhi,Delhi,True,28.534762,76.91609,31.3,True,19-10-2026 23:00:00
+"IGI Airport (T3), Delhi - IITM",site_106,IITM,Delhi,Delhi,Delhi,True,28.5627763,77.1180053,12.3,True,19-10-2026 23:00:00
+"IGNOU_Maidan Garhi, Delhi - DPCC",site_6080,DPCC,Delhi,Delhi,Delhi,True,28.493624,77.201159,15.4,True,19-10-2026 23:00:00
+"IHBAS, Dilshad Garden, Delhi - CPCB",site_114,CPCB,Delhi,Delhi,Delhi,True,28.6811736,77.3025234,10.0,True,19-10-2026 23:00:00
+"IIT Delhi, Delhi - IITM",site_6060,IITM,Delhi,Delhi,Delhi,True,28.54246,77.191651,10.2,True,19-10-2026 23:00:00
+"IMD Lodhi Road, Delhi - IITM",site_109,IITM,Delhi,Delhi,Delhi,True,28.5918245,77.2273074,4.5,True,19-10-2026 23:00:00
+"ITO, Delhi - CPCB",site_117,CPCB,Delhi,Delhi,Delhi,True,28.628624,77.24106,2.4,True,19-10-2026 23:00:00
+"JNU, Delhi - DPCC",site_6076,DPCC,Delhi,Delhi,Delhi,True,28.540721,77.168544,11.1,True,19-10-2026 23:00:00
+"Jahangirpuri, Delhi - DPCC",site_1423,DPCC,Delhi,Delhi,Delhi,True,28.73282,77.170633,12.1,True,19-10-2026 23:00:00
+"Jawaharlal Nehru Stadium, Delhi - DPCC",site_1424,DPCC,Delhi,Delhi,Delhi,True,28.58028,77.233829,5.9,True,19-10-2026 23:00:00
+"Jharoda Kalan, Delhi-DPCC",site_100412,DPCC,Delhi,Delhi,Delhi,True,28.645274,76.956375,25.5,True,19-10-2026 23:00:00
+"Karala,Delhi-DPCC",site_100415,DPCC,Delhi,Delhi,Delhi,True,28.7313303,77.0402585,20.5,True,19-10-2026 23:00:00
+"Maidan Garhi ,Delhi-DPCC",site_100407,DPCC,Delhi,Delhi,Delhi,True,28.475672,77.213538,17.3,True,19-10-2026 23:00:00
+"Major Dhyan Chand National Stadium, Delhi - DPCC",site_1425,DPCC,Delhi,Delhi,Delhi,True,28.611281,77.237738,3.0,True,19-10-2026 23:00:00
+"Mandir Marg, Delhi - DPCC",site_122,DPCC,Delhi,Delhi,Delhi,True,28.636429,77.201067,1.6,True,19-10-2026 23:00:00
+"Mundka, Delhi - DPCC",site_1561,DPCC,Delhi,Delhi,Delhi,True,28.684678,77.076574,14.9,True,19-10-2026 23:00:00
+"NIH Narela , Delhi - DPCC",site_100423,DPCC,Delhi,Delhi,Delhi,True,28.858447,77.095248,27.9,True,19-10-2026 23:00:00
+"NSIT Dwarka, Delhi - CPCB",site_115,CPCB,Delhi,Delhi,Delhi,True,28.60909,77.0325413,18.1,True,19-10-2026 23:00:00
+"NSUT Jaffarpur, Delhi - DPCC",site_6077,DPCC,Delhi,Delhi,Delhi,True,28.594004,76.909423,30.3,True,19-10-2026 23:00:00
+"Najafgarh, Delhi - DPCC",site_1427,DPCC,Delhi,Delhi,Delhi,True,28.570173,76.933762,28.5,True,19-10-2026 23:00:00
+"Nangloi,Delhi-DPCC",site_100422,DPCC,Delhi,Delhi,Delhi,True,28.6835525,77.0742812,15.1,True,19-10-2026 23:00:00
+"Narela, Delhi - DPCC",site_1426,DPCC,Delhi,Delhi,Delhi,True,28.822836,77.101981,24.0,True,19-10-2026 23:00:00
+"Nehru Nagar, Delhi - DPCC",site_1429,DPCC,Delhi,Delhi,Delhi,True,28.56789,77.250515,7.8,True,19-10-2026 23:00:00
+"North Campus, DU, Delhi - IITM",site_105,IITM,Delhi,Delhi,Delhi,True,28.689924,77.214261,6.5,True,19-10-2026 23:00:00
+"Okhla Phase-2, Delhi - DPCC",site_1428,DPCC,Delhi,Delhi,Delhi,True,28.530785,77.271255,12.4,True,19-10-2026 23:00:00
+"Patparganj, Delhi - DPCC",site_1431,DPCC,Delhi,Delhi,Delhi,True,28.623763,77.287209,6.9,True,19-10-2026 23:00:00
+"Punjabi Bagh, Delhi - DPCC",site_125,DPCC,Delhi,Delhi,Delhi,True,28.674045,77.131023,9.6,True,19-10-2026 23:00:00
+"Pusa, Delhi - DPCC",site_1563,DPCC,Delhi,Delhi,Delhi,True,28.636818,77.173597,4.2,True,19-10-2026 23:00:00
+"Pusa, Delhi - IITM",site_107,IITM,Delhi,Delhi,Delhi,True,28.63611,77.173332,4.3,True,19-10-2026 23:00:00
+"R K Puram, Delhi - DPCC",site_124,DPCC,Delhi,Delhi,Delhi,True,28.563262,77.186937,8.1,True,19-10-2026 23:00:00
+"Rohini, Delhi - DPCC",site_1430,DPCC,Delhi,Delhi,Delhi,True,28.732528,77.11992,14.7,True,19-10-2026 23:00:00
+"Shadipur, Delhi - CPCB",site_113,CPCB,Delhi,Delhi,Delhi,True,28.6514781,77.1473105,7.1,True,19-10-2026 23:00:00
+"Sirifort, Delhi - CPCB",site_119,CPCB,Delhi,Delhi,Delhi,True,28.5504249,77.2159377,9.0,True,19-10-2026 23:00:00
+"Sonia Vihar, Delhi - DPCC",site_1432,DPCC,Delhi,Delhi,Delhi,True,28.710508,77.249485,9.3,True,19-10-2026 23:00:00
+"Sri Aurobindo Marg, Delhi - DPCC",site_1562,DPCC,Delhi,Delhi,Delhi,True,28.531346,77.190156,11.4,True,19-10-2026 23:00:00
+"Talkatora Garden, Delhi - DPCC",site_6081,DPCC,Delhi,Delhi,Delhi,True,28.62181,77.1944633,2.4,True,19-10-2026 23:00:00
+"Tikri Kalan ,Delhi-DPCC",site_100417,DPCC,Delhi,Delhi,Delhi,True,28.67518,76.980506,23.6,True,19-10-2026 23:00:00
+"Uttam Nagar ,Delhi-DPCC",site_100416,DPCC,Delhi,Delhi,Delhi,True,28.6375265,77.0571176,15.6,True,19-10-2026 23:00:00
+"Vasundhara Enclave, Delhi - DPCC",site_100411,DPCC,Delhi,Delhi,Delhi,True,28.603699,77.321644,10.7,True,19-10-2026 23:00:00
+"Vivek Vihar, Delhi - DPCC",site_1435,DPCC,Delhi,Delhi,Delhi,True,28.672342,77.31526,10.6,True,19-10-2026 23:00:00
+"Wazirpur, Delhi - DPCC",site_1434,DPCC,Delhi,Delhi,Delhi,True,28.699793,77.165453,9.1,True,19-10-2026 23:00:00
+"H.B. Colony, Bhiwani - HSPCB",site_5047,HSPCB,Haryana,Bhiwani,Bhiwani,False,28.806223,76.141105,106.7,True,19-10-2026 23:00:00
+"Mini Secretariat, Charkhi Dadri - HSPCB",site_5339,HSPCB,Haryana,Charkhi Dadri,Charkhi Dadri,False,28.593883,76.270653,92.4,True,19-10-2026 23:00:00
+"Nathu Colony, Ballabgarh - HSPCB",site_5060,HSPCB,Haryana,Ballabgarh,Faridabad,True,28.3419248,77.319699,33.7,True,19-10-2026 23:00:00
+"New Industrial Town, Faridabad - HSPCB",site_5340,HSPCB,Haryana,Faridabad,Faridabad,True,28.39072,77.30059,28.0,True,19-10-2026 23:00:00
+"Sector 11, Faridabad - HSPCB",site_5342,HSPCB,Haryana,Faridabad,Faridabad,True,28.376058,77.315741,30.0,True,19-10-2026 23:00:00
+"Sector 30, Faridabad - HSPCB",site_5341,HSPCB,Haryana,Faridabad,Faridabad,True,28.4417,77.3217,23.5,True,19-10-2026 23:00:00
+"Amity University, Panchgaon - IITM",site_6011,IITM,Haryana,Panchgaon,Gurugram,True,28.3153,76.9143,45.9,True,19-10-2026 23:00:00
+"NISE Gwal Pahari, Gurugram - IITM",site_5025,IITM,Haryana,Gurugram,Gurugram,True,28.422681,77.148944,24.1,True,19-10-2026 23:00:00
+"Sector-2 IMT, Manesar - HSPCB",site_5039,HSPCB,Haryana,Manesar,Gurugram,True,28.360699,76.93609,40.7,True,19-10-2026 23:00:00
+"Sector-51, Gurugram - HSPCB",site_5345,HSPCB,Haryana,Gurugram,Gurugram,True,28.4227,77.0667,27.5,True,19-10-2026 23:00:00
+"Teri Gram, Gurugram - HSPCB",site_5344,HSPCB,Haryana,Gurugram,Gurugram,True,28.4275,77.1465,23.7,True,19-10-2026 23:00:00
+"Vikas Sadan, Gurugram - HSPCB",site_146,HSPCB,Haryana,Gurugram,Gurugram,True,28.4501238,77.0263051,27.4,True,19-10-2026 23:00:00
+"Arya Nagar, Bahadurgarh - HSPCB",site_5045,HSPCB,Haryana,Bahadurgarh,Jhajjar,False,28.6701,76.9254,28.7,True,19-10-2026 23:00:00
+"Police Lines, Jind - HSPCB",site_5056,HSPCB,Haryana,Jind,Jind,False,29.307814,76.337619,113.9,True,19-10-2026 23:00:00
+"Sector-12, Karnal - HSPCB",site_5049,HSPCB,Haryana,Karnal,Karnal,False,29.6953,77.0027,120.1,True,19-10-2026 23:00:00
+"Shastri Nagar, Narnaul - HSPCB",site_5053,HSPCB,Haryana,Narnaul,Mahendragarh,False,28.060249,76.113115,125.3,True,19-10-2026 23:00:00
+"General Hospital, Mandikhera(Nuh) - HSPCB",site_5055,HSPCB,Haryana,Mandikhera,Nuh,False,27.9002,76.9938,84.2,True,19-10-2026 23:00:00
+"Shyam Nagar, Palwal - HSPCB",site_5050,HSPCB,Haryana,Palwal,Palwal,False,28.1485564,77.3320667,54.9,True,19-10-2026 23:00:00
+"Sector-18, Panipat - HSPCB",site_5048,HSPCB,Haryana,Panipat,Panipat,False,29.432304,76.972765,92.1,True,19-10-2026 23:00:00
+"Municipal Corporation Office, Dharuhera -  HSPCB",site_5044,HSPCB,Haryana,Dharuhera,Rewari,False,28.2068,76.7997,62.4,True,19-10-2026 23:00:00
+"MD University, Rohtak - HSPCB",site_147,HSPCB,Haryana,Rohtak,Rohtak,False,28.52123,76.37138,83.5,True,19-10-2026 23:00:00
+"Murthal, Sonipat - HSPCB",site_5041,HSPCB,Haryana,Sonipat,Sonipat,False,29.0272,77.0621,46.5,True,19-10-2026 23:00:00
+"Moti Doongri, Alwar - RSPCB",site_1390,RSPCB,Rajasthan,Alwar,Alwar,False,27.554793,76.611536,133.6,True,19-10-2026 23:00:00
+"Vigyan Nagar, Alwar - RSPCB",site_100389,RSPCB,Rajasthan,Alwar,Alwar,False,27.598796,76.63861,128.1,True,19-10-2026 23:00:00
+"Krishna Nagar, Bharatpur - RSPCB",site_5695,RSPCB,Rajasthan,Bharatpur,Bharatpur,False,27.215415,77.50873,160.1,True,19-10-2026 23:00:00
+"New Anaj Mandi, Khairthal - RSPCB",site_6090,RSPCB,Rajasthan,Khairthal,Khairthal-Tijara,False,27.8015617,76.6365217,108.4,True,19-10-2026 23:00:00
+"RIICO Ind. Area III, Bhiwadi - RSPCB",site_1391,RSPCB,Rajasthan,Bhiwadi,Khairthal-Tijara,False,28.194909,76.862296,59.7,True,19-10-2026 23:00:00
+"Vasundhara Nagar_UIT, Bhiwadi - RSPCB",site_5982,RSPCB,Rajasthan,Bhiwadi,Khairthal-Tijara,False,28.207266,76.829265,60.5,True,19-10-2026 23:00:00
+"Nagar Palika Parishad, Baraut - UPPCB",site_100400,UPPCB,Uttar Pradesh,Baraut,Baghpat,False,29.09956,77.26235,52.2,True,19-10-2026 23:00:00
+"Sardar Patel Inter College, Baghpat - UPPCB",site_5585,UPPCB,Uttar Pradesh,Baghpat,Baghpat,False,28.964949,77.278761,37.6,True,19-10-2026 23:00:00
+"Kalindi Kunj, Khurja - UPPCB",site_5603,UPPCB,Uttar Pradesh,Khurja,Bulandshahr,False,28.2348927,77.8683002,77.5,True,19-10-2026 23:00:00
+"Yamunapuram, Bulandshahr - UPPCB",site_1542,UPPCB,Uttar Pradesh,Bulandshahr,Bulandshahr,False,28.406963,77.849831,66.7,True,19-10-2026 23:00:00
+"Knowledge Park - III, Greater Noida - UPPCB",site_1541,UPPCB,Uttar Pradesh,Greater Noida,Gautam Buddh Nagar,True,28.47272,77.482,31.4,True,19-10-2026 23:00:00
+"Knowledge Park - V, Greater Noida - UPPCB",site_5121,UPPCB,Uttar Pradesh,Greater Noida,Gautam Buddh Nagar,True,28.557054,77.453663,24.6,True,19-10-2026 23:00:00
+"Sector - 125, Noida - UPPCB",site_153,UPPCB,Uttar Pradesh,Noida,Gautam Buddh Nagar,True,28.5447608,77.3231257,14.2,True,19-10-2026 23:00:00
+"Sector - 62, Noida - IITM",site_111,IITM,Uttar Pradesh,Noida,Gautam Buddh Nagar,True,28.6245479,77.3577104,13.8,True,19-10-2026 23:00:00
+"Sector-1, Noida - UPPCB",site_5123,UPPCB,Uttar Pradesh,Noida,Gautam Buddh Nagar,True,28.5898,77.3101,10.2,True,19-10-2026 23:00:00
+"Sector-116, Noida - UPPCB",site_5122,UPPCB,Uttar Pradesh,Noida,Gautam Buddh Nagar,True,28.56923,77.393848,18.6,True,19-10-2026 23:00:00
+"Govindpuram, Ghaziabad - UPPCB",site_6088,UPPCB,Uttar Pradesh,Ghaziabad,Ghaziabad,True,28.694528,77.494705,28.0,True,19-10-2026 23:00:00
+"Indirapuram, Ghaziabad - UPPCB",site_5082,UPPCB,Uttar Pradesh,Ghaziabad,Ghaziabad,True,28.646233,77.358075,13.9,True,19-10-2026 23:00:00
+"Loni, Ghaziabad - UPPCB",site_5083,UPPCB,Uttar Pradesh,Ghaziabad,Ghaziabad,True,28.757294,77.278792,15.2,True,19-10-2026 23:00:00
+"Prashant Garden, Khora - UPPCB",site_6089,UPPCB,Uttar Pradesh,Khora,Ghaziabad,True,28.61119,77.34206,12.4,True,19-10-2026 23:00:00
+"Sanjay Nagar, Ghaziabad - UPPCB",site_5081,UPPCB,Uttar Pradesh,Ghaziabad,Ghaziabad,True,28.685382,77.453839,23.9,True,19-10-2026 23:00:00
+"Vasundhara, Ghaziabad - UPPCB",site_144,UPPCB,Uttar Pradesh,Ghaziabad,Ghaziabad,True,28.6603346,77.3572563,14.1,True,19-10-2026 23:00:00
+"Ved Vihar-Loni, Ghaziabad - UPPCB",site_6091,UPPCB,Uttar Pradesh,Ghaziabad,Ghaziabad,True,28.739153,77.273668,13.2,True,19-10-2026 23:00:00
+"Wave City, Ghaziabad - UPPCB",site_100401,UPPCB,Uttar Pradesh,Ghaziabad,Ghaziabad,True,28.646675,77.489049,26.6,True,19-10-2026 23:00:00
+"Anand Vihar, Hapur - UPPCB",site_5023,UPPCB,Uttar Pradesh,Hapur,Hapur,False,28.725645,77.749675,53.0,True,19-10-2026 23:00:00
+"Ganga Nagar, Meerut - UPPCB",site_5258,UPPCB,Uttar Pradesh,Meerut,Meerut,False,28.999264,77.7590354,66.8,True,19-10-2026 23:00:00
+"MIET College, Meerut - UPPCB",site_6093,UPPCB,Uttar Pradesh,Meerut,Meerut,False,28.972677,77.641018,56.1,True,19-10-2026 23:00:00
+"Pallavpuram Phase 2, Meerut - UPPCB",site_5257,UPPCB,Uttar Pradesh,Meerut,Meerut,False,29.06351,77.709723,67.9,True,19-10-2026 23:00:00
+"New Mandi, Muzaffarnagar - UPPCB",site_1550,UPPCB,Uttar Pradesh,Muzaffarnagar,Muzaffarnagar,False,29.4723508,77.7194031,105.5,True,19-10-2026 23:00:00
+"New Tehsil, Shamli - UPPCB",site_100395,UPPCB,Uttar Pradesh,Shamli,Shamli,False,29.4603683,77.3410291,93.0,True,19-10-2026 23:00:00

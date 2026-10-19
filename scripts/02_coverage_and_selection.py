@@ -1,14 +1,16 @@
 """Read raw CPCB daily files, compute coverage per station, and select stations.
 
-Input : data/raw/cpcb_daily/*.xlsx | *.xls | *.csv   (one file per station, 24-hour averages)
+Input : data/raw/cpcb_daily/*.csv | *.xlsx | *.xls   (one file per station, daily values)
+        Preferred: CPCB Data Repository files, Raw_Data_2024_site_<id>_<name>_1D.csv.
+        CCR Advanced Search exports (Advance_Search_*.xlsx) are also read.
         data/meta/ncr_stations.csv                    (from 01_build_station_list.py)
 Output: data/interim/cpcb_daily_ncr.csv               (location, date, PM2.5, RH, WS, WD, AT, RF)
         outputs/tables/station_coverage.csv
         data/meta/ncr_stations_selected.csv
         outputs/figures/coverage_heatmap.png
 
-File naming: put the CPCB site id in the file name if you can (e.g. site_301_2024.xlsx).
-Otherwise the station is matched by the name in the file header or the file name.
+Stations are matched by the site id in the file name (site_5024), else by the station
+name in the file header or the file name.
 
 Selection rule (decided before looking at results):
   1. PM2.5 daily coverage >= MIN_COVERAGE over the study period, raw values, before any filling.
@@ -45,9 +47,6 @@ COLUMN_ALIASES = {
     "at": "AT", "temp": "AT", "temperature": "AT", "ambient temperature": "AT",
     "rf": "RF", "rainfall": "RF",
 }
-# The CPCB Excel export never includes WS, even for WS-only requests (checked 2026-10-19).
-# Wind speed comes from ERA5 (u10, v10) instead, so a missing WS column is expected.
-NOT_EXPORTED = {"WS"}
 DATE_HEADERS = {"from date", "timestamp", "date", "from date time", "datetime"}
 DATE_FORMATS = ["%d-%m-%Y %H:%M", "%d-%m-%Y", "%Y-%m-%d %H:%M:%S", "%Y-%m-%d %H:%M",
                 "%Y-%m-%d", "%d/%m/%Y %H:%M", "%d/%m/%Y"]
@@ -148,7 +147,7 @@ def main():
             asked = next((re.sub(r"^parameter[s]?\s*[:,]?\s*", "", ln.strip(), flags=re.I)
                           for ln in preamble if re.match(r"\s*parameter", ln, re.I)), "")
             asked = {COLUMN_ALIASES.get(p.strip().lower()) for p in re.split(r"[,;]", asked)} - {None}
-            for col in sorted(asked - set(df.columns) - NOT_EXPORTED):
+            for col in sorted(asked - set(df.columns)):
                 dropped_cols.append((os.path.basename(path), st.station, col))
             df.insert(0, "date", parse_dates(table.iloc[:, 0], path))
             df.insert(0, "location", st.station)

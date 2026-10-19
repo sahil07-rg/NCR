@@ -1,2 +1,2 @@
-location,cov_PM2.5,cov_RH,cov_WD,cov_AT,cov_RF,first_pm25,longest_gap_days,site_id,agency,state,city,district,core_ncr,latitude,longitude,dist_delhi_km,reports_pm25_now,last_update,selected,reason
-"Alipur, Delhi - DPCC",0.9972677595628415,0.9972677595628415,0.9972677595628415,0.9972677595628415,0.9972677595628415,2024-01-01,1,site_5024,DPCC,Delhi,Delhi,Delhi,True,28.815329,77.15301,21.4,True,19-10-2026 23:00:00,True,
+location,cov_PM2.5,cov_RH,cov_WS,cov_WD,cov_AT,cov_RF,first_pm25,longest_gap_days,site_id,agency,state,city,district,core_ncr,latitude,longitude,dist_delhi_km,reports_pm25_now,last_update,selected,reason
+"Alipur, Delhi - DPCC",1.0,1.0,0.0,1.0,1.0,1.0,2024-01-01,0,site_5024,DPCC,Delhi,Delhi,Delhi,True,28.815329,77.15301,21.4,True,19-10-2026 23:00:00,True,

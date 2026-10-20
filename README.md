@@ -83,6 +83,17 @@ continuous urban airshed. Outer NCR (28 stations spread over 21 districts, media
 rural/urban setting, and isolated single stations add little to leave-one-station-out validation.
 The selection rule below then decides which core stations are used.
 
+### Download result (2026-10-21)
+- 57 of the 82 core stations have a 2024 file in the CPCB Data Repository. The other 25 opened
+  after 2024: the 14 site_1004xx stations have no files at all; Cantonment Area, Commonwealth
+  Sports Complex, IGNOU Maidan Garhi, IIT Delhi, JNU, NSUT Jaffarpur, Talkatora Garden, Amity
+  University (Panchgaon), Govindpuram, Prashant Garden (Khora) and Ved Vihar-Loni start in 2025-26.
+- Selection: **53 stations** (Delhi 35, Gautam Buddh Nagar 6, Faridabad 4, Ghaziabad 4,
+  Gurugram 4). Dropped: Pusa IITM (80 m twin of Pusa DPCC), Sirifort (74%), NISE Gwal Pahari
+  (43%), Chandni Chowk (39%).
+- **Station weather is incomplete:** of the 53, only 28 have AT, RH and RF on at least 75% of
+  days (14 have no AT at all, 9 no RH, 19 no RF). See `outputs/tables/station_coverage.csv`.
+
 ### Selection rule (fixed before seeing results)
 1. Raw daily PM2.5 present on at least **75%** of days in 2024 (after removing negative,
    implausible and flat-lined values, before any gap filling).

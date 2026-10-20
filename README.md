@@ -110,6 +110,21 @@ Why: only 28 of 53 stations have usable station AT, RH and RF; one consistent so
 all 53 stations, and the same inputs exist at every location for the satellite-only variant.
 State this in the paper's data section.
 
+## Week 2: satellite and reanalysis extraction
+
+One-time setup (credentials stay outside this repository):
+1. **CDS (ERA5):** create `~/.cdsapirc` with your CDS `url` and `key`, and accept the licences
+   for "ERA5-Land hourly data" and "ERA5 hourly data on single levels" on the CDS website.
+2. **Earth Engine:** run `.venv/bin/earthengine authenticate`, then
+   `export EE_PROJECT=<your-cloud-project-id>` (the project registered for Earth Engine).
+
+| Step | Command | Output |
+|---|---|---|
+| 5. Satellite + static | `.venv/bin/python scripts/06_extract_earth_engine.py` | `data/interim/maiac_daily.csv`, `ndvi_16day.csv`, `static_covariates.csv`, `outputs/tables/aod_missingness.csv` |
+| 6. ERA5-Land + ERA5 | `.venv/bin/python scripts/07_extract_era5.py` | `data/raw/era5/*.nc` (not in git), `data/interim/era5_daily.csv` |
+
+AOD missingness is recorded from the raw MAIAC retrievals, before any gap filling.
+
 ### Selection rule (fixed before seeing results)
 1. Raw daily PM2.5 present on at least **75%** of days in 2024 (after removing negative,
    implausible and flat-lined values, before any gap filling).

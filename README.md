@@ -55,6 +55,15 @@ Notes:
 - The script still reads Advanced Search files if one is ever needed; it flags any requested
   parameter missing from the export.
 
+**Tracking progress:** `.venv/bin/python scripts/05_download_checklist.py` lists what to pick on
+the portal (State / City / Station) for every core NCR station, marks which ones are downloaded,
+and writes `outputs/tables/download_checklist.csv`. Run it after each session. No renaming is
+needed: the site id in the repository file name links it to its station.
+
+The 14 core stations with site ids 100401+ (e.g. Burari, Chhawla, Wave City) are one recent batch
+and probably have no 2024 data. They are listed last: try one, and skip the rest if it has no
+2024 file.
+
 Order of work:
 1. All 82 **core NCR** stations (`core_ncr == True`): Delhi, Gurugram, Faridabad, Noida/Greater Noida, Ghaziabad.
 2. Outer NCR stations (28) are not downloaded (see Study area).

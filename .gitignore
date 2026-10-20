@@ -5,9 +5,8 @@ __pycache__/
 .cdsapirc
 *.key
 .env
-# Rebuilt by scripts 02/07 from files in the repo; extraction outputs that need
-# Earth Engine credentials to rebuild are kept in git.
+# Rebuilt by script 02 from files in the repo. Extraction outputs (Earth Engine, ERA5)
+# need credentials to rebuild, so they are kept in git.
 data/interim/cpcb_daily_ncr.csv
-data/interim/era5_daily.csv
 .claude/
 data/raw/era5/

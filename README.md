@@ -94,6 +94,22 @@ The selection rule below then decides which core stations are used.
 - **Station weather is incomplete:** of the 53, only 28 have AT, RH and RF on at least 75% of
   days (14 have no AT at all, 9 no RH, 19 no RF). See `outputs/tables/station_coverage.csv`.
 
+### Weather source (decided 2026-10-21)
+**All weather inputs come from reanalysis for all 53 stations**; CPCB station weather is not
+used in the models (it is kept in the data only for a sanity comparison).
+- **ERA5-Land** (0.1°, hourly), nearest cell: 2 m temperature (AT), 2 m dewpoint → relative
+  humidity (RH, Magnus formula), total precipitation (RF, daily sum), 10 m u/v wind → wind
+  speed (WS) and direction (WD), surface pressure.
+- **ERA5** (0.25°, hourly): boundary layer height (PBLH), as the daily mean and the mean of
+  05:00 and 08:00 UTC (satellite overpass). Not available in ERA5-Land.
+- Daily values are aggregated over the **IST day** (18:30 UTC previous day to 18:30 UTC) to match
+  CPCB's 24-hour averages, which run 00:00 to 24:00 IST.
+- `humidity_index = RH × AT / 100` is computed from the ERA5-Land RH and AT.
+
+Why: only 28 of 53 stations have usable station AT, RH and RF; one consistent source keeps
+all 53 stations, and the same inputs exist at every location for the satellite-only variant.
+State this in the paper's data section.
+
 ### Selection rule (fixed before seeing results)
 1. Raw daily PM2.5 present on at least **75%** of days in 2024 (after removing negative,
    implausible and flat-lined values, before any gap filling).

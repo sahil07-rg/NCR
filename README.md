@@ -57,7 +57,7 @@ Notes:
 
 Order of work:
 1. All 82 **core NCR** stations (`core_ncr == True`): Delhi, Gurugram, Faridabad, Noida/Greater Noida, Ghaziabad.
-2. Outer NCR stations (28) only if we decide to include them.
+2. Outer NCR stations (28) are not downloaded (see Study area).
 
 Run step 3 after the first 2 or 3 files. If the reader cannot parse the CPCB format, it prints the
 problem: fix that before downloading everything.
@@ -65,6 +65,14 @@ problem: fix that before downloading everything.
 Stations that existed in 2024 but closed later are not in the live CPCB feed. If the portal lists
 an NCR station that is missing from `ncr_stations.csv`, download it anyway and add its row
 (name, site id, coordinates) to the CSV by hand.
+
+### Study area (decided 2026-10-20)
+**Core NCR only**: Delhi NCT plus Gurugram, Faridabad, Gautam Buddh Nagar (Noida, Greater Noida)
+and Ghaziabad. That is 82 of the 110 NCR stations, all within 46 km of central Delhi, one
+continuous urban airshed. Outer NCR (28 stations spread over 21 districts, median 80 km and up to
+160 km from Delhi, mostly one station per town) is excluded: it is a different, mixed
+rural/urban setting, and isolated single stations add little to leave-one-station-out validation.
+The selection rule below then decides which core stations are used.
 
 ### Selection rule (fixed before seeing results)
 1. Raw daily PM2.5 present on at least **75%** of days in 2024 (after removing negative,

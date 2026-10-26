@@ -10,3 +10,5 @@ __pycache__/
 data/interim/cpcb_daily_ncr.csv
 .claude/
 data/raw/era5/
+# Manuscript drafts (author emails; unpublished text) stay out of the public repo
+manuscript/

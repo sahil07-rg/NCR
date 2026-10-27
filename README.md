@@ -125,6 +125,13 @@ One-time setup (credentials stay outside this repository):
 
 AOD missingness is recorded from the raw MAIAC retrievals, before any gap filling.
 
+Extraction results (2026-10-27):
+- MAIAC AOD missing on 44.4% of 2024 station-days; 24.7% of non-monsoon station-days (Jan 54%,
+  Jul-Sep 92-98%, Oct-Nov 6-9%). See `outputs/tables/aod_missingness.csv`.
+- ERA5: 19,398 station-days (53 x 366), complete. Against CPCB station sensors where present:
+  AT r = 0.92 (ERA5 1.2 °C cooler), RH r = 0.87 (ERA5 +1.4 points), WS r = 0.26 (urban station
+  anemometers read low; WS is not a model input).
+
 ### Selection rule (fixed before seeing results)
 1. Raw daily PM2.5 present on at least **75%** of days in 2024 (after removing negative,
    implausible and flat-lined values, before any gap filling).
